@@ -1,0 +1,37 @@
+[
+  {
+    "input": "Congratulations! You have won a free iPhone. Click this link now to claim your prize.",
+    "spam_label": "NOT SPAM",
+    "spam_confidence": 0.9314,
+    "sentiment": "POSITIVE",
+    "sentiment_confidence": 0.9997
+  },
+  {
+    "input": "Hey, are we still meeting for the project discussion tomorrow at 10?",
+    "spam_label": "NOT SPAM",
+    "spam_confidence": 0.9347,
+    "sentiment": "POSITIVE",
+    "sentiment_confidence": 0.9311
+  },
+  {
+    "input": "URGENT: Your bank account is suspended. Verify your details immediately.",
+    "spam_label": "NOT SPAM",
+    "spam_confidence": 0.93,
+    "sentiment": "NEGATIVE",
+    "sentiment_confidence": 0.9984
+  },
+  {
+    "input": "Thanks a lot for helping me with the assignment, it was really useful!",
+    "spam_label": "NOT SPAM",
+    "spam_confidence": 0.9375,
+    "sentiment": "POSITIVE",
+    "sentiment_confidence": 0.9998
+  },
+  {
+    "input": "The food was cold and the service was terrible.",
+    "spam_label": "NOT SPAM",
+    "spam_confidence": 0.9365,
+    "sentiment": "NEGATIVE",
+    "sentiment_confidence": 0.9997
+  }
+]
